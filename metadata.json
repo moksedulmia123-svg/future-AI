@@ -1,0 +1,6 @@
+{
+  "name": "Future AI",
+  "description": "Create realistic images, cinematic videos, natural voices, and complete digital projects with AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
